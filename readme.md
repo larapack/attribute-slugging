@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> For unique slugs on Eloquent models, we recommend [spatie/laravel-sluggable](https://github.com/spatie/laravel-sluggable). The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 # attribute-slugging
 Allows your Eloquent Model to automatically generate a unique slug for a attribute on save.
 
